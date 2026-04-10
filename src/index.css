@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* your custom styles */
+.glass-card {
+  @apply rounded-2xl border p-4 shadow-sm bg-white;
+}
+
+.glass-card-hover {
+  @apply rounded-2xl border p-4 shadow-sm hover:shadow-md transition bg-white;
+}
+
+.stat-card {
+  @apply rounded-2xl border p-4 shadow-sm bg-white;
+}
